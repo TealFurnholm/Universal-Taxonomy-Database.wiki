@@ -6,7 +6,7 @@ Computers are dumb when it comes to pattern recognition. We see "E. coli K112" a
 
 
 ### Public databases are a mess. 
-Their naming is a mess. Their organization is a mess. Taxonomy, Genes, or Genomes, all messes. Their not bothering to give strains their own unique id # even though it is the easiest thing in the world to to so now all strains of E.coli, including the harmless ones in you poop and the ones that make you bleed from the kidneys, all have the same identification #, is a mess. "Rules of Naming" page provides semi-detailed list of problems I've discovered and fixed in the taxonomy. "Code Walk Through" describes the script itself. Whether you agree with my approach or not, organism names change all the time because as we sequence more organisms phylogenetic lineages become more refined. 
+Their naming is a mess. Their organization is a mess. Taxonomy, Genes, or Genomes, all messes. Their not bothering to give strains their own unique id # even though it is the easiest thing in the world to to so now all strains of E.coli, including the harmless ones in you poop and the ones that make you bleed from the kidneys, all have the same identification #, is a mess. "Rules of Naming" page provides semi-detailed list of problems I've discovered and fixed in the taxonomy. Whether you agree with my approach or not, organism names change all the time because as we sequence more organisms phylogenetic lineages become more refined. 
 
 
 ## Outcome: The phylogenetic tree of all named species 

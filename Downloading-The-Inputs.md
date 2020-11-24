@@ -1,5 +1,5 @@
 These inputs will get you the NCBI taxon ID#s, the JGI genome OID#s, and the lineages. It will also get you the structural names and types for the various viruses - which will be used to divide and classify the Mobile Nucleic Acids (MoNA "Kingdom").
-__
+***
 1. NCBI: Taxonomy data were downloaded from the NCBI FTP site: https://ftp.ncbi.nih.gov/pub/taxonomy/new_taxdump/
 * fullnamelineage.dmp
 * nodes.dmp
@@ -15,6 +15,5 @@ __
 *  - https://talk.ictvonline.org/files/master-species-lists/m/msl/8266/download
 *  - open in excel, save the 3rd tab - master species list - as a tab delimited text file "ICTV.txt" 
 *  - put with the rest of the input files
-<br>
-Now you are ready to run:
-* https://github.com/TealFurnholm/Universal-Taxonomy-Database/blob/master/Create_Taxonomy_Database.pl
+***
+Now you are ready to run: https://github.com/TealFurnholm/Universal-Taxonomy-Database/blob/master/Create_Taxonomy_Database.pl

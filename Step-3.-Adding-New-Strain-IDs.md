@@ -1,7 +1,6 @@
 # Get All The Assembly Summary Files
 * download the latest list of genomes in genbank
 >     wget https://ftp.ncbi.nlm.nih.gov/genomes/genbank/assembly_summary_genbank.txt
->     wget https://ftp.ncbi.nlm.nih.gov/genomes/refseq/assembly_summary_refseq.txt
 
 * get the file paths for the genomes
 >     grep "ftp://ftp.ncbi.nlm.nih.gov" assembly_summary_genbank.txt | awk -F'\t' '{print $20}'  > files.txt
@@ -25,6 +24,9 @@ This file links the genes to the taxon ids. The loop downloads the gbff file, th
 >         rm *genomic.gbff.gz;
 >     done < files.txt;
 
+* NOTE: This takes a long time, so you probably want to split up your files.txt and run the chunks in parallel
+    * put each chunk into it's own folder, run the command above replacing "files.txt" with the chunk name, concatenate all the output
+    * cat */LocusToStrain.txt >> LocusToStrain.txt
 
 #now you have files.txt, get the locus and strains
 > * perl addStrains2DB.pl  <https://github.com/TealFurnholm/Universal-Taxonomy-Database/blob/master/addStrains2DB.pl>

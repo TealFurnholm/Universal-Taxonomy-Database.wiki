@@ -4,6 +4,7 @@ These inputs will get you the NCBI taxon ID#s, the JGI genome OID#s, and the lin
 > * fullnamelineage.dmp
 > * nodes.dmp
 > * taxidlineage.dmp
+> * merged.dmp
 2. IMG OIDS were directly exported from the database: https://img.jgi.doe.gov/cgi-bin/mer/main.cgi?oldLogin=false
 > * click on each of the categories of genomes (archaea/bacteria/plasmids/viruses/eukaryotes...) 
 > * make sure the following columns are selected (checkboxes at bottom)

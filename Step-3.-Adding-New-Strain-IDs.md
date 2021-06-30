@@ -1,3 +1,11 @@
+# **NOTE: this page is under construction ... well, really I've given up on it.
+* So NCBI has some lazy BS reason to not give each strain its own unique number. 
+* This grabs the gene loci and strain/species info - so that when you create/use a gene database, you can match up the gene loci to the actual strain. 
+* Needless to say, maintaining a large gene database all by myself is not what I want to do with my remaining life. 
+* I've switched to UniProt and RNAcentral to align Meta-omics data to proteins and various RNAs (respectively). 
+* Anyhoo, I'm keeping this here because using the wget + timeout to scrape the genbank files is useful for other things.
+
+
 # Get All The Assembly Summary Files
 * download the latest list of genomes in genbank
 >     wget https://ftp.ncbi.nlm.nih.gov/genomes/genbank/assembly_summary_genbank.txt
